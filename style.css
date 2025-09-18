@@ -1,0 +1,87 @@
+body {
+    font-family: sans-serif;
+    background-color: #202020;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    display: flex;
+    align-items: flex-start;
+    border: 3px solid #444;
+    padding: 20px;
+    background-color: #282828;
+    border-radius: 10px;
+}
+
+canvas {
+    border: 1px solid #444;
+    background-color: #101010;
+}
+
+.info {
+    margin-left: 20px;
+    font-size: 1.2em;
+    display: flex;
+    flex-direction: column;
+}
+
+.next-piece-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#next-piece {
+    background-color: #101010;
+    border: 1px solid #444;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #282828;
+    padding: 30px 40px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #444;
+}
+
+.modal-content h2 {
+    margin-top: 0;
+}
+
+#restart-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#restart-button:hover {
+    background-color: #45a049;
+}
+
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
